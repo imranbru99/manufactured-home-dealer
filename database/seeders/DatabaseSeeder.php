@@ -241,5 +241,7 @@ Staff: lot and setup records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
